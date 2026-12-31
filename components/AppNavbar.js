@@ -283,8 +283,8 @@ export default function AppNavbar({ locale = 'en', basePath = '', localeOverride
           </Link>
         </div>
       </details>
-      <Link className="ff-home-logo" href={localeBase} aria-label="Open Generative AI">
-        <BrandMark /><span className="ff-home-logo-word">Open Generative AI</span>
+      <Link className="ff-home-logo" href={localeBase} aria-label="NOVA MOTION AI">
+        <BrandMark /><span className="ff-home-logo-word">NOVA MOTION AI</span>
       </Link>
       <nav className="ff-home-nav-main" aria-label={home.navMain}>
         {navItems.map((item) => {
