@@ -800,6 +800,19 @@ export default function VideoStudio({
   // ── prompt ──
   const [prompt, setPrompt] = useState("");
 
+  // Receive prompt drafts from the NOVA MOTION AI dashboard.
+  useEffect(() => {
+    try {
+      const draft = window.sessionStorage.getItem("nova_prompt_draft");
+      if (draft) {
+        setPrompt(draft);
+        window.sessionStorage.removeItem("nova_prompt_draft");
+      }
+    } catch {
+      // The studio remains usable when session storage is unavailable.
+    }
+  }, []);
+
   useEffect(() => {
     if (validationError) setValidationError(null);
     // Clear previous validation warning once user updates required inputs
