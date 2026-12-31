@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
-import { LuArrowUpRight, LuClapperboard, LuClock3, LuFilm, LuFolderOpen, LuImagePlus, LuSparkles, LuWandSparkles, LuZap } from 'react-icons/lu';
+import { LuArrowUpRight, LuClapperboard, LuClock3, LuFilm, LuImagePlus, LuWandSparkles, LuZap } from 'react-icons/lu';
 
 const recent = [
   { title: 'Neon city sequence', type: 'Text to video', time: 'Just now', tone: 'nova-art-city' },
