@@ -808,6 +808,9 @@ export default function VideoStudio({
         setPrompt(draft);
         window.sessionStorage.removeItem("nova_prompt_draft");
       }
+      const requestedMode = window.sessionStorage.getItem("nova_video_mode");
+      if (requestedMode === "image") setImageMode(true);
+      if (requestedMode) window.sessionStorage.removeItem("nova_video_mode");
     } catch {
       // The studio remains usable when session storage is unavailable.
     }
