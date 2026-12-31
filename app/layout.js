@@ -1,5 +1,6 @@
 import './globals.css';
 import './home.css';
+import './nova-dashboard.css';
 import { Inter } from "next/font/google";
 import { headers } from 'next/headers';
 import { getLocaleConfig } from '@/lib/locales';
@@ -11,8 +12,8 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: 'Open Generative AI — Free AI Image & Video Studio',
-  description: 'Generate AI images and videos using 200+ models — Flux, Midjourney, Kling, Veo, Seedance and more.',
+  title: 'NOVA MOTION AI — Imagine it. Generate it.',
+  description: 'Create cinematic AI videos and images in your own creative workspace.'
 };
 
 export default async function RootLayout({ children }) {
